@@ -22,3 +22,22 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files
+.env
+.env.*
+
+# Vite / build caches
+.vite/
+.cache/
+.parcel-cache/
+
+# Test coverage
+coverage/
+
+# ESLint cache
+.eslintcache
+
+# Misc
+*.pem
+.cache-loader
